@@ -1,0 +1,5 @@
+{
+  "name": "React Checkers",
+  "description": "A classic game of checkers built with React and Tailwind CSS. Play against a friend on the same device. Features piece movement, capturing, kinging, and win detection.",
+  "requestFramePermissions": []
+}
